@@ -1,0 +1,63 @@
+.text-one{
+    color: #46260A;
+}
+
+.text-two{
+    color: #EDA406;
+}
+
+
+/* HEADER */
+.bg-header{
+    background: url("../img/honey-navbar.png") no-repeat;
+    background-size: cover;
+    position: fixed;
+    width: 100%;
+    height: 230px;
+    align-items: start;
+    z-index: 1000;
+}
+
+.nav-link.active{
+    color: #EDA406 !important;
+}
+
+.icon-header{
+    transition: .4s;
+}
+
+.icon-header:hover{
+    color: #EDA406;
+}
+
+@media (max-width: 990px){
+    .navbar-collapse{
+        background-color: #FDDA4C !important;
+        padding: 10px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 575.98px){
+    .bg-header{
+        background: url("../img/honey-navbar-sm.png") no-repeat;
+        background-size: cover;
+        position: fixed;
+        width: 100%;
+        height: 230px;
+        align-items: start;
+        z-index: 1000;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+    .bg-header{
+        background: url("../img/honey-navbar-md.png") no-repeat;
+        background-size: cover;
+        position: fixed;
+        width: 100%;
+        height: 230px;
+        align-items: start;
+        z-index: 1000;
+    }
+}
