@@ -1,13 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    position: relative;
+    overflow-x: hidden;
+}
+
+.bee{
+    position: fixed;
+    width: 80px;
+    z-index: 999;
+    pointer-events: none;
+}
+
+
+.bee-1{
+    top: -100px;
+    left: 20%;
+    animation: fromTop 10s linear infinite;
+}
+
+
+.bee-2{
+    top: 40%;
+    left: -100px;
+    animation: fromLeft 12s linear infinite;
+    animation-delay: 3s;
+}
+
+
+.bee-3{
+    top: 70%;
+    right: -100px;
+    animation: fromRight 14s linear infinite;
+    animation-delay: 6s;
+}
+
+.bee-4{
+    bottom: -100px;
+    left: 60%;
+    animation: fromBottom 11s linear infinite;
+    animation-delay: 8s;
+}
+
+
+@keyframes fromTop{
+    0%{
+        transform: translateY(-100px) rotate(0deg);
+    }
+    100%{
+        transform: translateY(120vh) rotate(360deg);
+    }
+}
+
+
+@keyframes fromLeft{
+    0%{
+        transform: translateX(-100px) rotate(0deg);
+    }
+    100%{
+        transform: translateX(120vw) rotate(360deg);
+    }
+}
+
+
+@keyframes fromRight{
+    0%{
+        transform: translateX(100px) rotate(0deg);
+    }
+    100%{
+        transform: translateX(-120vw) rotate(-360deg);
+    }
+}
+
+
+@keyframes fromBottom{
+    0%{
+        transform: translateY(100px) rotate(0deg);
+    }
+    100%{
+        transform: translateY(-120vh) rotate(360deg);
+    }
+}
+
 .text-one{
     color: #46260A;
 }
 
 .text-two{
-    color: #EDA406;
+    color: #F4AD1B;
+}
+
+.text-three{
+    color: #9D5E24;
+}
+
+.bg-one{
+    background-color: #46260A;
+}
+
+.bg-two{
+    background-color: #F4AD1B;
+}
+
+.bg-three{
+    background-color: #9D5E24;
+}
+
+.bg-four{
+    background-color: #FCEFDC;
 }
 
 .font-one{
     font-family:cursive;
+}
+
+.font-two{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.font-size-1{
+    font-size: 5rem;
 }
 
 
@@ -16,8 +132,9 @@
     background: url("../img/honey-navbar.png") no-repeat;
     background-size: cover;
     position: fixed;
+    top: 0;
     width: 100%;
-    height: 230px;
+    height: 150px;
     align-items: start;
     z-index: 1000;
 }
@@ -41,6 +158,16 @@
         text-align: center;
     }
 }
+/* MAIN */
+/* HERO */
+
+.hero{
+    background-color: #FCEFDC;
+    width: 100%;
+    margin-top: 60px;
+}
+
+
 
 @media (max-width: 575.98px){
     .bg-header{
@@ -51,6 +178,10 @@
         height: 230px;
         align-items: start;
         z-index: 1000;
+    }
+    .image-hero{
+        width: 100%;
+        margin-inline: auto;
     }
 }
 
@@ -64,14 +195,9 @@
         align-items: start;
         z-index: 1000;
     }
-}
-/* MAIN */
-/* HERO */
 
-.hero{
-    background: url(../img/1407443629844609.jpg) no-repeat center;
-    background-size: cover;
-    width: 100%;
-    height: 100vh;
-    margin-top: 50px;
+    .image-hero{
+        width: 75% !important;
+        margin-inline: auto;
+    }
 }
